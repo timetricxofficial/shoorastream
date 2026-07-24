@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="100%" stop-color="#1a0a2e"/>
+    </linearGradient>
+    <linearGradient id="adminGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f0f2e"/>
+    </linearGradient>
+    <linearGradient id="overlayGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0a2e"/>
+      <stop offset="100%" stop-color="#0a0a1a"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#6366f1"/>
+    </marker>
+    <marker id="arrY" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#22c55e"/>
+    </marker>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="620" fill="url(#bg)" rx="16"/>
+  <rect width="900" height="620" fill="none" stroke="#6366f1" stroke-width="1.5" rx="16" opacity="0.4"/>
+
+  <!-- Title -->
+  <text x="450" y="38" text-anchor="middle" fill="#fbbf24" font-size="20" font-weight="bold" filter="url(#glow)">🎯 ShooraStream — Archery Scoring System</text>
+  <line x1="60" y1="52" x2="840" y2="52" stroke="#6366f1" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- ═══════════════ COLUMN 1: ADMIN PANEL ═══════════════ -->
+  <rect x="30" y="68" width="250" height="490" rx="12" fill="url(#adminGrad)" stroke="#6366f1" stroke-width="1.5"/>
+  <rect x="30" y="68" width="250" height="36" rx="12" fill="#4f46e5" opacity="0.7"/>
+  <rect x="30" y="88" width="250" height="16" fill="#4f46e5" opacity="0.7"/>
+  <text x="155" y="91" text-anchor="middle" fill="white" font-size="12" font-weight="bold">👨‍💼 Admin Scoring Panel</text>
+
+  <!-- Score Display -->
+  <text x="155" y="125" text-anchor="middle" fill="#94a3b8" font-size="10">Current Set Points (auto-calculated)</text>
+  <rect x="55" y="132" width="90" height="40" rx="8" fill="#1e3a5f"/>
+  <text x="100" y="148" text-anchor="middle" fill="#60a5fa" font-size="11">India</text>
+  <text x="100" y="165" text-anchor="middle" fill="white" font-size="18" font-weight="bold">3</text>
+  <text x="155" y="158" text-anchor="middle" fill="#64748b" font-size="16" font-weight="bold">—</text>
+  <rect x="205" y="132" width="50" height="40" rx="8" fill="#3f0a0a"/>
+  <text x="230" y="148" text-anchor="middle" fill="#f87171" font-size="11">AUS</text>
+  <text x="230" y="165" text-anchor="middle" fill="white" font-size="18" font-weight="bold">1</text>
+  <text x="155" y="188" text-anchor="middle" fill="#fbbf24" font-size="9">Set Points (Auto) — no +/- buttons</text>
+
+  <!-- Divider -->
+  <line x1="50" y1="196" x2="260" y2="196" stroke="#334155" stroke-width="1"/>
+
+  <!-- Arrow Buttons Team A -->
+  <text x="55" y="214" fill="#60a5fa" font-size="11" font-weight="bold">🔵 India — Add Arrow</text>
+  <!-- Score buttons -->
+  <rect x="46" y="220" width="26" height="22" rx="4" fill="#4f46e5"/>
+  <text x="59" y="235" text-anchor="middle" fill="white" font-size="10" font-weight="bold">X</text>
+  <rect x="76" y="220" width="26" height="22" rx="4" fill="#4f46e5"/>
+  <text x="89" y="235" text-anchor="middle" fill="white" font-size="10">10</text>
+  <rect x="106" y="220" width="26" height="22" rx="4" fill="#4f46e5"/>
+  <text x="119" y="235" text-anchor="middle" fill="white" font-size="10">9</text>
+  <rect x="136" y="220" width="26" height="22" rx="4" fill="#4f46e5"/>
+  <text x="149" y="235" text-anchor="middle" fill="white" font-size="10">8</text>
+  <rect x="166" y="220" width="26" height="22" rx="4" fill="#4f46e5"/>
+  <text x="179" y="235" text-anchor="middle" fill="white" font-size="10">7</text>
+  <rect x="196" y="220" width="26" height="22" rx="4" fill="#4f46e5"/>
+  <text x="209" y="235" text-anchor="middle" fill="white" font-size="10">6</text>
+  <rect x="226" y="220" width="26" height="22" rx="4" fill="#7f1d1d"/>
+  <text x="239" y="235" text-anchor="middle" fill="white" font-size="10">↩</text>
+
+  <!-- Team A arrows display -->
+  <rect x="46" y="248" width="218" height="28" rx="5" fill="#0f172a"/>
+  <text x="56" y="261" fill="#64748b" font-size="9">Arrows: </text>
+  <circle cx="105" cy="262" r="9" fill="#3b82f6"/>
+  <text x="105" y="266" text-anchor="middle" fill="white" font-size="8" font-weight="bold">X</text>
+  <circle cx="122" cy="262" r="9" fill="#3b82f6"/>
+  <text x="122" y="266" text-anchor="middle" fill="white" font-size="8">9</text>
+  <circle cx="139" cy="262" r="9" fill="#3b82f6"/>
+  <text x="139" y="266" text-anchor="middle" fill="white" font-size="8">8</text>
+  <text x="158" y="266" fill="#64748b" font-size="8">= 27 pts</text>
+
+  <!-- Divider -->
+  <line x1="50" y1="285" x2="260" y2="285" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Arrow Buttons Team B -->
+  <text x="55" y="303" fill="#f87171" font-size="11" font-weight="bold">🔴 Australia — Add Arrow</text>
+  <rect x="46" y="309" width="26" height="22" rx="4" fill="#991b1b"/>
+  <text x="59" y="324" text-anchor="middle" fill="white" font-size="10" font-weight="bold">X</text>
+  <rect x="76" y="309" width="26" height="22" rx="4" fill="#991b1b"/>
+  <text x="89" y="324" text-anchor="middle" fill="white" font-size="10">10</text>
+  <rect x="106" y="309" width="26" height="22" rx="4" fill="#991b1b"/>
+  <text x="119" y="324" text-anchor="middle" fill="white" font-size="10">9</text>
+  <rect x="136" y="309" width="26" height="22" rx="4" fill="#991b1b"/>
+  <text x="149" y="324" text-anchor="middle" fill="white" font-size="10">8</text>
+  <rect x="166" y="309" width="26" height="22" rx="4" fill="#991b1b"/>
+  <text x="179" y="324" text-anchor="middle" fill="white" font-size="10">7</text>
+  <rect x="196" y="309" width="26" height="22" rx="4" fill="#991b1b"/>
+  <text x="209" y="324" text-anchor="middle" fill="white" font-size="10">6</text>
+  <rect x="226" y="309" width="26" height="22" rx="4" fill="#7f1d1d"/>
+  <text x="239" y="324" text-anchor="middle" fill="white" font-size="10">↩</text>
+
+  <!-- Team B arrows display -->
+  <rect x="46" y="337" width="218" height="28" rx="5" fill="#0f172a"/>
+  <text x="56" y="350" fill="#64748b" font-size="9">Arrows: </text>
+  <circle cx="105" cy="351" r="9" fill="#ef4444"/>
+  <text x="105" y="355" text-anchor="middle" fill="white" font-size="8">9</text>
+  <circle cx="122" cy="351" r="9" fill="#ef4444"/>
+  <text x="122" y="355" text-anchor="middle" fill="white" font-size="8">8</text>
+  <circle cx="139" cy="351" r="9" fill="#334155"/>
+  <text x="139" y="355" text-anchor="middle" fill="#64748b" font-size="8">—</text>
+  <text x="158" y="355" fill="#64748b" font-size="8">= 17 pts</text>
+
+  <!-- Divider -->
+  <line x1="50" y1="374" x2="260" y2="374" stroke="#334155" stroke-width="1"/>
+
+  <!-- Set Tally -->
+  <text x="55" y="392" fill="#fbbf24" font-size="10" font-weight="bold">📊 Set Points Tally</text>
+  <rect x="46" y="398" width="218" height="52" rx="6" fill="#0f172a"/>
+  <text x="56" y="414" fill="#94a3b8" font-size="9">S1:</text>
+  <text x="72" y="414" fill="#60a5fa" font-size="9" font-weight="bold">2</text>
+  <text x="80" y="414" fill="#64748b" font-size="9">–</text>
+  <text x="86" y="414" fill="#f87171" font-size="9" font-weight="bold">0</text>
+  <text x="96" y="414" fill="#22c55e" font-size="8">🏆A</text>
+  <text x="56" y="430" fill="#94a3b8" font-size="9">S2:</text>
+  <text x="72" y="430" fill="#60a5fa" font-size="9" font-weight="bold">1</text>
+  <text x="80" y="430" fill="#64748b" font-size="9">–</text>
+  <text x="86" y="430" fill="#f87171" font-size="9" font-weight="bold">1</text>
+  <text x="96" y="430" fill="#94a3b8" font-size="8">🤝 Draw</text>
+  <text x="56" y="446" fill="#fbbf24" font-size="9" font-weight="bold">Total: 3 – 1</text>
+  <text x="145" y="446" fill="#64748b" font-size="8">(synced to overlay)</text>
+
+  <!-- Next Set Button -->
+  <rect x="46" y="460" width="218" height="26" rx="6" fill="#16a34a"/>
+  <text x="155" y="477" text-anchor="middle" fill="white" font-size="10" font-weight="bold">⏭️ End Set — Move to Next</text>
+
+  <!-- Reset Button -->
+  <rect x="46" y="492" width="218" height="22" rx="6" fill="#374151"/>
+  <text x="155" y="507" text-anchor="middle" fill="#94a3b8" font-size="9">🔄 Reset All Archery Data</text>
+
+  <!-- ═══════════════ COLUMN 2: MONGODB / API ═══════════════ -->
+  <rect x="340" y="68" width="210" height="490" rx="12" fill="#071a0f" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="340" y="68" width="210" height="36" rx="12" fill="#15803d" opacity="0.6"/>
+  <rect x="340" y="88" width="210" height="16" fill="#15803d" opacity="0.6"/>
+  <text x="445" y="91" text-anchor="middle" fill="white" font-size="12" font-weight="bold">🗄️ MongoDB + API</text>
+
+  <text x="445" y="120" text-anchor="middle" fill="#86efac" font-size="10" font-weight="bold">POST /updateArchery</text>
+
+  <!-- API Payload box -->
+  <rect x="358" y="128" width="175" height="120" rx="7" fill="#0a1a0a" stroke="#166534" stroke-width="1"/>
+  <text x="368" y="145" fill="#64748b" font-size="9">Request body:</text>
+  <text x="368" y="162" fill="#86efac" font-size="9">action: "addArrow"</text>
+  <text x="368" y="177" fill="#86efac" font-size="9">team: "teamA"</text>
+  <text x="368" y="192" fill="#86efac" font-size="9">score: 9</text>
+  <line x1="368" y1="202" x2="522" y2="202" stroke="#166534" stroke-width="0.8"/>
+  <text x="368" y="218" fill="#64748b" font-size="9">auto-calculates set pts</text>
+  <text x="368" y="233" fill="#22c55e" font-size="9">version += 1  ✅</text>
+
+  <!-- Document structure -->
+  <text x="445" y="268" text-anchor="middle" fill="#86efac" font-size="10" font-weight="bold">Match Document</text>
+  <rect x="358" y="274" width="175" height="185" rx="7" fill="#0a1a0a" stroke="#166534" stroke-width="1"/>
+  <text x="368" y="291" fill="#64748b" font-size="8">teamA.score: 3</text>
+  <text x="368" y="306" fill="#64748b" font-size="8">teamB.score: 1</text>
+  <text x="368" y="321" fill="#94a3b8" font-size="8" font-weight="bold">archery:</text>
+  <text x="376" y="336" fill="#64748b" font-size="8">currentSetIndex: 1</text>
+  <text x="376" y="351" fill="#64748b" font-size="8">sets[0].teamA: [10,9,8]</text>
+  <text x="376" y="366" fill="#64748b" font-size="8">sets[0].teamB: [9,8,7]</text>
+  <text x="376" y="381" fill="#22c55e" font-size="8">sets[0].winner: "teamA"</text>
+  <text x="376" y="396" fill="#22c55e" font-size="8">sets[0].teamASetPoints: 2</text>
+  <text x="376" y="411" fill="#22c55e" font-size="8">sets[0].teamBSetPoints: 0</text>
+  <text x="376" y="426" fill="#64748b" font-size="8">sets[1].teamA: [10,9,8]</text>
+  <text x="376" y="441" fill="#64748b" font-size="8">sets[1].teamB: [9,8,...]</text>
+  <text x="368" y="456" fill="#fbbf24" font-size="8" font-weight="bold">version: 47</text>
+
+  <!-- Polling label -->
+  <text x="445" y="490" text-anchor="middle" fill="#22c55e" font-size="9">Overlay polls /version</text>
+  <text x="445" y="504" text-anchor="middle" fill="#64748b" font-size="8">every ~2s. Fetches full</text>
+  <text x="445" y="518" text-anchor="middle" fill="#64748b" font-size="8">data on version change</text>
+
+  <!-- ═══════════════ COLUMN 3: OBS OVERLAY ═══════════════ -->
+  <rect x="618" y="68" width="252" height="490" rx="12" fill="url(#overlayGrad)" stroke="#fbbf24" stroke-width="1.5"/>
+  <rect x="618" y="68" width="252" height="36" rx="12" fill="#92400e" opacity="0.6"/>
+  <rect x="618" y="88" width="252" height="16" fill="#92400e" opacity="0.6"/>
+  <text x="744" y="91" text-anchor="middle" fill="white" font-size="12" font-weight="bold">📺 OBS Overlay (Viewer)</text>
+
+  <!-- Scoreboard on overlay -->
+  <text x="744" y="120" text-anchor="middle" fill="#fde68a" font-size="10">Scoreboard Bar</text>
+  <rect x="632" y="126" width="224" height="52" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <rect x="632" y="126" width="78" height="52" rx="8" fill="#3730a3"/>
+  <text x="671" y="149" text-anchor="middle" fill="white" font-size="10" font-weight="bold">India</text>
+  <text x="671" y="164" text-anchor="middle" fill="#93c5fd" font-size="9">Set Pts (Auto)</text>
+  <text x="744" y="159" text-anchor="middle" fill="white" font-size="22" font-weight="bold">3 — 1</text>
+  <rect x="778" y="126" width="78" height="52" rx="8" fill="#7f1d1d"/>
+  <text x="817" y="149" text-anchor="middle" fill="white" font-size="10" font-weight="bold">Australia</text>
+  <text x="817" y="164" text-anchor="middle" fill="#fca5a5" font-size="9">Set Pts (Auto)</text>
+
+  <!-- Arrows panel on overlay -->
+  <text x="744" y="200" text-anchor="middle" fill="#fde68a" font-size="10">Live Arrow Tracker Panel</text>
+  <rect x="632" y="206" width="224" height="70" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="744" y="224" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="bold">Set 2 Arrows</text>
+  <!-- India arrow dots -->
+  <circle cx="648" cy="250" r="11" fill="#3b82f6"/>
+  <text x="648" y="254" text-anchor="middle" fill="white" font-size="9" font-weight="bold">X</text>
+  <circle cx="666" cy="250" r="11" fill="#3b82f6"/>
+  <text x="666" y="254" text-anchor="middle" fill="white" font-size="9">9</text>
+  <circle cx="684" cy="250" r="11" fill="#3b82f6"/>
+  <text x="684" y="254" text-anchor="middle" fill="white" font-size="9">8</text>
+  <!-- Center label -->
+  <text x="744" y="254" text-anchor="middle" fill="#475569" font-size="8">S1:2-0 S2:1-1</text>
+  <!-- Australia arrow dots -->
+  <circle cx="804" cy="250" r="11" fill="#ef4444"/>
+  <text x="804" y="254" text-anchor="middle" fill="white" font-size="9">9</text>
+  <circle cx="822" cy="250" r="11" fill="#ef4444"/>
+  <text x="822" y="254" text-anchor="middle" fill="white" font-size="9">8</text>
+  <circle cx="840" cy="250" r="11" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="840" y="254" text-anchor="middle" fill="#475569" font-size="9">—</text>
+
+  <!-- Scoring table -->
+  <text x="744" y="298" text-anchor="middle" fill="#fde68a" font-size="10">Set Point Rules</text>
+  <rect x="632" y="305" width="224" height="115" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <!-- Table header -->
+  <rect x="632" y="305" width="224" height="22" rx="8" fill="#1e293b"/>
+  <rect x="632" y="319" width="224" height="8" fill="#1e293b"/>
+  <text x="700" y="320" text-anchor="middle" fill="#94a3b8" font-size="8" font-weight="bold">Situation</text>
+  <text x="800" y="320" text-anchor="middle" fill="#94a3b8" font-size="8" font-weight="bold">Points</text>
+  <!-- Row 1 -->
+  <text x="660" y="338" fill="#60a5fa" font-size="8">Team A arrows &gt; Team B</text>
+  <text x="800" y="338" text-anchor="middle" fill="#22c55e" font-size="9" font-weight="bold">A:+2  B:0</text>
+  <!-- Row 2 -->
+  <text x="660" y="354" fill="#f87171" font-size="8">Team B arrows &gt; Team A</text>
+  <text x="800" y="354" text-anchor="middle" fill="#22c55e" font-size="9" font-weight="bold">A:0  B:+2</text>
+  <!-- Row 3 -->
+  <text x="660" y="370" fill="#94a3b8" font-size="8">Totals are equal</text>
+  <text x="800" y="370" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="bold">A:+1  B:+1</text>
+  <!-- Row 4 -->
+  <line x1="640" y1="378" x2="848" y2="378" stroke="#1e293b" stroke-width="1"/>
+  <text x="660" y="393" fill="#fbbf24" font-size="8" font-weight="bold">Main Score =</text>
+  <text x="660" y="407" fill="#94a3b8" font-size="8">Sum of all set points</text>
+
+  <!-- Timer area -->
+  <text x="744" y="445" text-anchor="middle" fill="#fde68a" font-size="10">Extra Counter (optional)</text>
+  <rect x="680" y="451" width="130" height="34" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1"/>
+  <text x="695" y="472" fill="#fbbf24" font-size="14" font-weight="bold">+ 2:34</text>
+  <text x="780" y="472" fill="#64748b" font-size="9">running</text>
+
+  <text x="744" y="510" text-anchor="middle" fill="#64748b" font-size="8">Appears only when Extra Counter is running</text>
+  <text x="744" y="524" text-anchor="middle" fill="#64748b" font-size="8">Auto-hides when it reaches 0:00</text>
+
+  <!-- ═══════ FLOW ARROWS ═══════ -->
+  <!-- Admin → MongoDB -->
+  <path d="M 284 200 Q 312 200 338 200" stroke="#6366f1" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <text x="311" y="192" text-anchor="middle" fill="#6366f1" font-size="8" font-weight="bold">API</text>
+  <text x="311" y="210" text-anchor="middle" fill="#475569" font-size="7">POST</text>
+
+  <!-- Admin → MongoDB (nextSet) -->
+  <path d="M 284 470 Q 312 470 338 470" stroke="#22c55e" stroke-width="2" fill="none" marker-end="url(#arrG)"/>
+  <text x="311" y="463" text-anchor="middle" fill="#22c55e" font-size="8">Next Set</text>
+
+  <!-- MongoDB → Overlay -->
+  <path d="M 554 200 Q 586 200 616 200" stroke="#fbbf24" stroke-width="2" fill="none" marker-end="url(#arrY)"/>
+  <text x="585" y="190" text-anchor="middle" fill="#fbbf24" font-size="8">Poll</text>
+  <text x="585" y="210" text-anchor="middle" fill="#475569" font-size="7">~2s</text>
+
+  <!-- MongoDB → Overlay (bottom) -->
+  <path d="M 554 460 Q 586 460 616 460" stroke="#fbbf24" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrY)"/>
+  <text x="585" y="453" text-anchor="middle" fill="#475569" font-size="7">version</text>
+  <text x="585" y="469" text-anchor="middle" fill="#475569" font-size="7">check</text>
+
+  <!-- Legend at bottom -->
+  <line x1="30" y1="572" x2="870" y2="572" stroke="#6366f1" stroke-width="0.8" opacity="0.4"/>
+  <circle cx="50" cy="595" r="6" fill="#3b82f6"/>
+  <text x="62" y="599" fill="#94a3b8" font-size="9">India arrows</text>
+  <circle cx="140" cy="595" r="6" fill="#ef4444"/>
+  <text x="152" y="599" fill="#94a3b8" font-size="9">Australia arrows</text>
+  <rect x="240" y="589" width="12" height="12" rx="2" fill="#4f46e5"/>
+  <text x="258" y="599" fill="#94a3b8" font-size="9">Arrow score btn</text>
+  <text x="400" y="599" fill="#fbbf24" font-size="9">X = 10 pts (bullseye)</text>
+  <text x="520" y="599" fill="#94a3b8" font-size="9">M = 0 pts (miss)</text>
+  <text x="640" y="599" fill="#22c55e" font-size="9">↩ = Undo last arrow</text>
+  <text x="780" y="599" fill="#6366f1" font-size="9">3 arrows/set default</text>
+</svg>
